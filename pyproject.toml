@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepsweep-cli"
+version = "0.3.0"
+description = "Record the dependencies you install in a project, see their size, and remove them (with permission) when you're done."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+keywords = ["dependencies", "cleanup", "disk-space", "pip", "npm", "cli"]
+
+[project.scripts]
+deepsweep = "deepsweep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
